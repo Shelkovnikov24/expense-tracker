@@ -1,6 +1,5 @@
 # Weather Diary — Дневник погоды
 
-**Автор:** Илья Шелковников
 **Вариант:** Weather Diary
 **Дата сдачи:** 29.04.2026
 
@@ -19,5 +18,4 @@
 ## Инструкция по запуску
 1. Убедитесь, что на компьютере установлен Python 3.10+.
 2. Склонируйте репозиторий:
-   ```bash
-   git clone [https://github.com/Shelkovnikov24/weather-diary.git](https://github.com/Shelkovnikov24/weather-diary.git)
+```bash
